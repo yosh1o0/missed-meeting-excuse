@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-ENTRY_TEXT = 'I prepared so well I rehearsed the meeting in my head, declared victory, and forgot the actual meeting existed.'
+ENTRY_TEXT = 'I prepared so thoroughly I rehearsed it in my head, declared victory, and never showed up to the real meeting.'
 
 assert len(ENTRY_TEXT.split()) <= 20
 assert len(ENTRY_TEXT) <= 150
